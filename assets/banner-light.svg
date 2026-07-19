@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Bhushit Nema. Agent systems with a statistical backbone. A false positive rate curve rises from 5.0 percent to 24.1 percent across 14 daily peeks.">
+  <rect width="1280" height="320" fill="#ffffff"/>
+
+  <!-- text block -->
+  <text x="80" y="140" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#1f2328">Bhushit Nema</text>
+  <text x="82" y="184" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#c2410c">Agent systems with a statistical backbone</text>
+  <text x="82" y="217" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#59636e">Draft, then human approves. Every claim measured against ground truth.</text>
+
+  <!-- motif: peeking false positive curve -->
+  <text x="780" y="46" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#59636e">false positive rate vs daily peeks</text>
+
+  <!-- axis -->
+  <line x1="780" y1="250" x2="1180" y2="250" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="780" y="270" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">1</text>
+  <text x="1180" y="270" text-anchor="end" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">14 daily looks</text>
+
+  <!-- corrected baseline at 5% -->
+  <line x1="780" y1="218" x2="1180" y2="218" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="980" y="211" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">5.0% corrected</text>
+
+  <!-- naive rising curve -->
+  <path d="M780,218 L811,197 L842,182 L872,170 L903,160 L965,144 L1057,125 L1180,97" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="780" cy="218" r="3.5" fill="#c2410c"/>
+  <circle cx="1180" cy="97" r="3.5" fill="#c2410c"/>
+  <text x="1176" y="88" text-anchor="end" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#c2410c">24.1% naive</text>
+</svg>
