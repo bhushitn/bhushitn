@@ -1,26 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Bhushit Nema. Agent systems with a statistical backbone. A false positive rate curve rises from 5.0 percent to 24.1 percent across 14 daily peeks.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Bhushit Nema. Agent systems with a statistical backbone. A cycling readout of skills: AI engineering, machine learning, experimentation, statistics, MLOps and tooling, applied domains.">
+  <style>
+    .grp { opacity: 0; animation: cyc 15s linear infinite; }
+    .g0 { animation-delay: 0s; } .g1 { animation-delay: 2.5s; } .g2 { animation-delay: 5s; }
+    .g3 { animation-delay: 7.5s; } .g4 { animation-delay: 10s; } .g5 { animation-delay: 12.5s; }
+    @keyframes cyc {
+      0% { opacity: 0; } 2.4% { opacity: 1; } 14.2% { opacity: 1; } 16.66% { opacity: 0; } 100% { opacity: 0; }
+    }
+    .marker { animation: hop 15s linear infinite; }
+    @keyframes hop {
+      0%, 16.6% { transform: translateX(0); }
+      16.7%, 33.3% { transform: translateX(96px); }
+      33.4%, 49.9% { transform: translateX(192px); }
+      50%, 66.6% { transform: translateX(288px); }
+      66.7%, 83.3% { transform: translateX(384px); }
+      83.4%, 100% { transform: translateX(480px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .grp { animation: none; }
+      .g0 { opacity: 1; }
+      .marker { animation: none; }
+    }
+  </style>
+
   <rect width="1280" height="320" fill="#0d1117"/>
 
-  <!-- text block -->
+  <!-- identity block -->
   <text x="80" y="140" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#e6edf3">Bhushit Nema</text>
   <text x="82" y="184" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#fb923c">Agent systems with a statistical backbone</text>
   <text x="82" y="217" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#9198a1">Draft, then human approves. Every claim measured against ground truth.</text>
 
-  <!-- motif: peeking false positive curve -->
-  <text x="780" y="46" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#9198a1">false positive rate vs daily peeks</text>
+  <!-- skill readout -->
+  <text x="710" y="92" font-family="Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#9198a1">SKILL READOUT</text>
 
-  <!-- axis -->
-  <line x1="780" y1="250" x2="1180" y2="250" stroke="#30363d" stroke-width="1.5"/>
-  <text x="780" y="270" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">1</text>
-  <text x="1180" y="270" text-anchor="end" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">14 daily looks</text>
+  <g class="grp g0">
+    <text x="710" y="146" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">AI engineering</text>
+    <text x="710" y="180" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">agent systems &#183; LLM evaluation &#183; harnesses</text>
+    <text x="710" y="204" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">RAG &#183; structured outputs &#183; human-in-the-loop</text>
+  </g>
+  <g class="grp g1">
+    <text x="710" y="146" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">Machine learning</text>
+    <text x="710" y="180" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">forecasting &#183; supervised &#183; unsupervised</text>
+    <text x="710" y="204" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">NLP &#183; anomaly detection &#183; deep learning</text>
+  </g>
+  <g class="grp g2">
+    <text x="710" y="146" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">Experimentation</text>
+    <text x="710" y="180" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">A/B testing &#183; causal inference</text>
+    <text x="710" y="204" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">sequential tests &#183; power and MDE</text>
+  </g>
+  <g class="grp g3">
+    <text x="710" y="146" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">Statistics</text>
+    <text x="710" y="180" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">statistical modeling &#183; bootstrap CIs</text>
+    <text x="710" y="204" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">calibration &#183; time series &#183; visualization</text>
+  </g>
+  <g class="grp g4">
+    <text x="710" y="146" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">MLOps and tooling</text>
+    <text x="710" y="180" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">Python &#183; SQL &#183; Docker &#183; CI/CD</text>
+    <text x="710" y="204" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">AWS and Bedrock &#183; model monitoring</text>
+  </g>
+  <g class="grp g5">
+    <text x="710" y="146" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3">Applied domains</text>
+    <text x="710" y="180" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">finance &#183; clinical safety &#183; trust and safety</text>
+    <text x="710" y="204" font-family="Menlo, Consolas, monospace" font-size="14.5" fill="#9198a1">retail and marketing &#183; EdTech</text>
+  </g>
 
-  <!-- corrected baseline at 5% -->
-  <line x1="780" y1="218" x2="1180" y2="218" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="5 5"/>
-  <text x="980" y="211" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">5.0% corrected</text>
-
-  <!-- naive rising curve -->
-  <path d="M780,218 L811,197 L842,182 L872,170 L903,160 L965,144 L1057,125 L1180,97" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="780" cy="218" r="3.5" fill="#fb923c"/>
-  <circle cx="1180" cy="97" r="3.5" fill="#fb923c"/>
-  <text x="1176" y="88" text-anchor="end" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#fb923c">24.1% naive</text>
+  <!-- truth line with stepping marker: position = which group is on -->
+  <line x1="710" y1="248" x2="1190" y2="248" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle class="marker" cx="710" cy="248" r="5" fill="#fb923c"/>
+  <text x="1190" y="272" text-anchor="end" font-family="Menlo, Consolas, monospace" font-size="12" fill="#9198a1">6 of many</text>
 </svg>
