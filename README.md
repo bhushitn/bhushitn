@@ -16,9 +16,9 @@ These are a few of my personal projects, and they share one idea. An agent is on
 
 Every number above is reproduced by the linked repository's own committed code and evaluation harness.
 
-## Writing and profiles
+## Elsewhere
 
-Medium: _add link_ · LinkedIn: _add link_
+[LinkedIn](https://www.linkedin.com/in/bhushitnema) · [Medium](https://medium.com/@bnema)
 
 ## Currently
 
