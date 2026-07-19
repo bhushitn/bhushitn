@@ -18,7 +18,7 @@ Every number above is reproduced by the linked repository's own committed code a
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/bhushitnema) · [Medium](https://medium.com/@bnema)
+[bhushitn.github.io](https://bhushitn.github.io) · [LinkedIn](https://www.linkedin.com/in/bhushitnema) · [Medium](https://medium.com/@bnema)
 
 ## Currently
 
